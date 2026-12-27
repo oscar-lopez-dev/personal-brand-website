@@ -38,7 +38,7 @@
 
 ### Prerequisites
 - Node.js 18.x or later
-- npm or pnpm
+- pnpm
 
 ### Installation
 
@@ -48,13 +48,13 @@ git clone https://github.com/oscar-lopez-dev/personal-brand-website.git
 cd personal-brand-website
 
 # Install dependencies
-npm install
+pnpm install
 ```
 
 ### Development Server
 
 ```bash
-npm run dev
+pnpm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) to view the website locally.
@@ -63,16 +63,16 @@ Open [http://localhost:3000](http://localhost:3000) to view the website locally.
 
 ```bash
 # Run unit tests
-npm run test
+pnpm run test
 
 # Run tests in watch mode
-npm run test:watch
+pnpm run test:watch
 
 # TypeScript type check
-npm run typecheck
+pnpm run typecheck
 
 # Production build
-npm run build
+pnpm run build
 ```
 
 ---

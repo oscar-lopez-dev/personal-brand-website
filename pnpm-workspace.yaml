@@ -1,0 +1,6 @@
+allowBuilds:
+  esbuild: true
+  sharp: false
+overrides:
+  # Next pins a postcss version with known vulnerabilities
+  "next>postcss": ^8.5.23
